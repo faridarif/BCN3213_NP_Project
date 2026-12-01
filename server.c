@@ -24,7 +24,7 @@ typedef struct {
     int sockfd;
     struct sockaddr_in addr;
     pthread_t thread;
-    char name[NICK_MAX];   /* set by HELLO; empty until the client registers */
+    char name[NICK_MAX];   /* set by HELLO, empty until the client registers */
 } client_t;
 
 // Global array of client pointers
